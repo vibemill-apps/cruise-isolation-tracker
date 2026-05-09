@@ -5,7 +5,7 @@ export default function Page() {
   return (
     <div className="min-h-[calc(100vh-3.5rem)]">
       <header className="mb-6 md:mb-8">
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-3">
           <h1 className="text-balance text-2xl sm:text-3xl font-semibold tracking-tight">
             {data.title}
           </h1>
